@@ -1,0 +1,34 @@
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/*.iml
+android/.idea/
+android/local.properties
+android/app/release/
+android/*.jks
+android/*.keystore
+android/app/src/main/assets/api_keys.properties
+
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/venv/
+backend/.env
+backend/server_logs.txt
+backend/logs/
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*~
+.vscode/
+.idea/
+
+# API Keys and Sensitive Data
+**/gradle.properties
+**/.env
+**/api_keys.properties
